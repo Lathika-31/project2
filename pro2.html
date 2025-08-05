@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QuickBite Food Delivery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    
+      body {
+  margin: 0;
+  font-family: 'Poppins','Roboto';
+ background-color:rgb(230, 212, 215);
+      }
+      
+    header {
+      background: #b3a6e8;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      
+    }
+    header h1 {
+    font-family:garamond;
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .features {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-top: 30px;
+     
+      
+    }
+    .feature-box:hover
+    {
+        border-radius: 8px;
+        background-color: darkgrey;
+        transform: scale(1.09);
+        
+      
+    }
+    .feature-box {
+      background: white;
+      border-top: 5px solid #bc3b3b61;
+      background-color: rgb(197, 234, 246);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin: 10px;
+      flex: 1 1 200px;
+      max-width: 300px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    }
+    .feature-box img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .feature-box h3 {
+      margin-top: 10px;
+      color: #025d28;
+    }
+    .feature-box p {
+      color: #555;
+    }
+    .order-section {
+      background: #805d42;
+      color: rgb(152, 150, 235);
+      padding: 40px 20px;
+    }
+    .order-section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+    .order-section button {
+      background: rgb(152, 222, 249);
+      color: #000102be;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1em;
+      border-radius: 5px;
+      cursor: pointer;
+    
+    }
+    .order-section button:hover {
+      background: #e3aeae;
+    }
+    footer {
+      background: #7e3434;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8em;
+      }
+      .order-section h2 {
+        font-size: 1.5em;
+      }
+      .feature-box {
+        max-width: 90%;
+      }
+      .order-section button {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Grab a Bite</h1>
+    <p>Delicious food delivered to your doorstep</p>
+  </header>
+
+  <section>
+    <h2>Why Choose Us?</h2>
+    <div class="features">
+      <div class="feature-box">
+        <img src="f1.jpeg" alt="Fresh Ingredients">
+        <h3>Fresh Ingredients</h3>
+        <p>We use only the freshest ingredients to prepare your meals.</p>
+      </div>
+      <div class="feature-box">
+        <img src="f2.jpeg" alt="Fast Delivery">
+        <h3>Fast Delivery</h3>
+        <p>Get your food delivered within 30 minutes guaranteed.</p>
+      </div>
+      <div class="feature-box">
+        <img src="f3.jpeg" alt="Affordable Prices">
+        <h3>Affordable Prices</h3>
+        <p>Enjoy tasty meals at prices that fit your budget.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="order-section">
+    <h2>Order Now</h2>
+    <button>View Menu</button>
+  </section>
+
+  <footer>
+    &copy; 2025 QuickBite. All rights reserved.
+  </footer>
+
+</body>
+</html>
